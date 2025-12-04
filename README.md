@@ -1,4 +1,4 @@
-# Media Player App 🎵📽️
+# Media Player App 
 A modern Flutter-based media player with local playback and YouTube video downloading.  
 Built for Android, Windows, and Web with a smooth, clean UI.
 
